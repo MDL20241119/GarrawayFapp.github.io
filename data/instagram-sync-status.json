@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-08T11:49:26.773108Z",
+  "checked_at": "2026-12-08T23:29:28.068270Z",
   "state": "success",
   "content_updated_at": "2026-12-08T11:49:26.773108Z",
-  "last_fetch_succeeded_at": "2026-12-08T11:49:26.773108Z",
+  "last_fetch_succeeded_at": "2026-12-08T23:29:28.068270Z",
   "api_host": "graph.instagram.com",
   "api_version": "v27.0",
   "publication": {
@@ -21,7 +21,7 @@
     "endpoint_family": "instagram_login",
     "account_type": "MEDIA_CREATOR"
   },
-  "content_changed": true,
+  "content_changed": false,
   "posts": 6,
   "feed_sha256": "a4e96855b5b593ee7aa1515722acb6bb3652a84a6a712ad0ec290dad1a3f7d7a",
   "observed_api_versions": [
