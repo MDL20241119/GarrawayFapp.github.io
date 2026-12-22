@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-22T08:48:15.319351Z",
+  "checked_at": "2026-12-22T16:40:40.864848Z",
   "state": "success",
-  "content_updated_at": "2026-12-22T08:48:15.319351Z",
-  "last_fetch_succeeded_at": "2026-12-22T08:48:15.319351Z",
+  "content_updated_at": "2026-12-22T16:40:40.864848Z",
+  "last_fetch_succeeded_at": "2026-12-22T16:40:40.864848Z",
   "api_host": "graph.instagram.com",
   "api_version": "v27.0",
   "publication": {
     "schema_version": 1,
-    "feed_sha256": "55cf3351dfc0fb32ca3f72d3c06201325257ea7819a45755b9cbcd5c9141c240",
-    "latest_post_at": "2026-12-22T02:49:08Z"
+    "feed_sha256": "3d1d82e262ced8e87948c5e344d6677e7d2b15976e23ff3e805a7f8ee569059a",
+    "latest_post_at": "2026-12-22T10:41:48Z"
   },
   "credential": {
     "expires_at": null,
@@ -23,7 +23,7 @@
   },
   "content_changed": true,
   "posts": 6,
-  "feed_sha256": "55cf3351dfc0fb32ca3f72d3c06201325257ea7819a45755b9cbcd5c9141c240",
+  "feed_sha256": "3d1d82e262ced8e87948c5e344d6677e7d2b15976e23ff3e805a7f8ee569059a",
   "observed_api_versions": [
     "v27.0"
   ]
