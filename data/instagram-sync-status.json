@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-22T02:05:13.483197Z",
+  "checked_at": "2026-12-22T08:48:15.319351Z",
   "state": "success",
-  "content_updated_at": "2026-12-21T10:24:45.746671Z",
-  "last_fetch_succeeded_at": "2026-12-22T02:05:13.483197Z",
+  "content_updated_at": "2026-12-22T08:48:15.319351Z",
+  "last_fetch_succeeded_at": "2026-12-22T08:48:15.319351Z",
   "api_host": "graph.instagram.com",
   "api_version": "v27.0",
   "publication": {
     "schema_version": 1,
-    "feed_sha256": "eeef9a0f8bfc8b0fa847e61d9e1956c052f1a895f4569a46bd4a110a887500b8",
-    "latest_post_at": "2026-12-21T09:44:02Z"
+    "feed_sha256": "55cf3351dfc0fb32ca3f72d3c06201325257ea7819a45755b9cbcd5c9141c240",
+    "latest_post_at": "2026-12-22T02:49:08Z"
   },
   "credential": {
     "expires_at": null,
@@ -21,9 +21,9 @@
     "endpoint_family": "instagram_login",
     "account_type": "MEDIA_CREATOR"
   },
-  "content_changed": false,
+  "content_changed": true,
   "posts": 6,
-  "feed_sha256": "eeef9a0f8bfc8b0fa847e61d9e1956c052f1a895f4569a46bd4a110a887500b8",
+  "feed_sha256": "55cf3351dfc0fb32ca3f72d3c06201325257ea7819a45755b9cbcd5c9141c240",
   "observed_api_versions": [
     "v27.0"
   ]
