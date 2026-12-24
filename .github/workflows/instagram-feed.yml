@@ -11,6 +11,8 @@ on:
       - main
     paths:
       - '.github/workflows/instagram-feed.yml'
+      # Independent watchdog can request recovery via a narrowly scoped push.
+      - '.github/instagram-recovery-request.json'
       - 'scripts/update_instagram.py'
       - 'scripts/test_instagram_feed.py'
       - 'scripts/instagram_credentials.py'
