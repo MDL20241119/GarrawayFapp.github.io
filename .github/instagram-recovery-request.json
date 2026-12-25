@@ -1,5 +1,6 @@
 {
   "schema_version": 1,
-  "requested_at": "2026-12-24T23:32:55Z",
-  "reason": "initial_recovery_trigger_validation"
+  "requested_at": "2026-12-25T01:06:51Z",
+  "reason": "scheduled_acquisition_stale",
+  "previous_success_at": "2026-12-24T23:34:02.461053Z"
 }
