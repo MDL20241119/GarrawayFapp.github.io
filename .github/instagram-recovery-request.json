@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "requested_at": "2026-12-29T20:08:08.521Z",
+  "requested_at": "2026-12-29T22:08:12.277Z",
   "reason": "scheduled_acquisition_stale",
-  "previous_success_at": "2026-12-29T18:08:40.834452Z"
+  "previous_success_at": "2026-12-29T20:27:03.249331Z"
 }
